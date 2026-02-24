@@ -7,8 +7,8 @@ from selenium.webdriver.support.wait import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.common.action_chains import ActionChains
 
-USERNAME = "a_kozhabay"
-PASSWORD = "Zxcvasdf2007."
+USERNAME = ""
+PASSWORD = ""
 UPDATE_INTERVAL = 30  # time in seconds on how often to update the page
 WAIT_TIME = 10  # time in seconds to wait for target element to appear, if it doesn't appear, the function will return
 SHOW_UI = True  # if True, the browser instance will be open. If False, it will be headless, which requires less cpu
